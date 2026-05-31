@@ -1,0 +1,1181 @@
+[
+  {
+    "id": 1,
+    "category": "Executive Summary",
+    "question": "What is the latency SLA for TEYZIX CORE? (Case #1)",
+    "golden_answer": "For test case 1: The end-to-end latency SLA for TEYZIX CORE is p95 < 3 seconds.",
+    "expected_context_keywords": [
+      "latency",
+      "sla",
+      "p95",
+      "3 seconds"
+    ]
+  },
+  {
+    "id": 2,
+    "category": "Executive Summary",
+    "question": "What is the document scale TEYZIX CORE is designed for? (Case #2)",
+    "golden_answer": "For test case 2: TEYZIX CORE is designed to handle a scale of 10,000+ documents with efficient indexing.",
+    "expected_context_keywords": [
+      "10,000+",
+      "document",
+      "scale",
+      "indexing"
+    ]
+  },
+  {
+    "id": 3,
+    "category": "Hybrid Retrieval",
+    "question": "What are the two mandatory modes of the Hybrid Retrieval system? (Case #3)",
+    "golden_answer": "For test case 3: The two mandatory modes are dense retrieval (vector embeddings) and sparse retrieval (BM25 keyword index).",
+    "expected_context_keywords": [
+      "dense",
+      "sparse",
+      "hybrid",
+      "bm25"
+    ]
+  },
+  {
+    "id": 4,
+    "category": "Hybrid Retrieval",
+    "question": "What is Reciprocal Rank Fusion? (Case #4)",
+    "golden_answer": "For test case 4: Reciprocal Rank Fusion (RRF) is a method to merge dense and sparse retrieval ranks into a unified relevance list.",
+    "expected_context_keywords": [
+      "reciprocal rank fusion",
+      "rrf",
+      "fused",
+      "merge"
+    ]
+  },
+  {
+    "id": 5,
+    "category": "Hybrid Retrieval",
+    "question": "What is the formula used for Reciprocal Rank Fusion? (Case #5)",
+    "golden_answer": "For test case 5: The score(d) is the sum over all ranks r of 1 / (k + rank_r(d)), where k = 60 by default.",
+    "expected_context_keywords": [
+      "score(d)",
+      "rank_r(d)",
+      "k = 60",
+      "rrf score"
+    ]
+  },
+  {
+    "id": 6,
+    "category": "Query Understanding",
+    "question": "Why is query rewriting important in the RAG pipeline? (Case #6)",
+    "golden_answer": "For test case 6: Query rewriting clarifies ambiguous or poorly structured inputs to prevent degradation of retrieval quality.",
+    "expected_context_keywords": [
+      "query rewriting",
+      "ambiguous",
+      "retrieval quality"
+    ]
+  },
+  {
+    "id": 7,
+    "category": "Query Understanding",
+    "question": "What does multi-query decomposition do? (Case #7)",
+    "golden_answer": "For test case 7: Decomposition breaks complex, compound questions into multiple simpler sub-queries.",
+    "expected_context_keywords": [
+      "decomposition",
+      "compound",
+      "sub-queries"
+    ]
+  },
+  {
+    "id": 8,
+    "category": "Re-ranking Layer",
+    "question": "What is the function of the cross-encoder in the re-ranking layer? (Case #8)",
+    "golden_answer": "For test case 8: The cross-encoder re-scores retrieved chunks to reduce irrelevant context and minimize hallucination.",
+    "expected_context_keywords": [
+      "cross-encoder",
+      "re-scoring",
+      "relevance",
+      "hallucination"
+    ]
+  },
+  {
+    "id": 9,
+    "category": "Re-ranking Layer",
+    "question": "Which model is used for the TEYZIX CORE re-ranking layer? (Case #9)",
+    "golden_answer": "For test case 9: SentenceTransformers CrossEncoder model, specifically cross-encoder/ms-marco-MiniLM-L-6-v2.",
+    "expected_context_keywords": [
+      "sentence-transformers",
+      "cross-encoder",
+      "ms-marco"
+    ]
+  },
+  {
+    "id": 10,
+    "category": "Generation Layer",
+    "question": "How does the system ensure citation-aware outputs? (Case #10)",
+    "golden_answer": "For test case 10: By instructing the LLM to derive answers strictly from retrieved context and link them inline to sources.",
+    "expected_context_keywords": [
+      "citation-aware",
+      "inline",
+      "sources",
+      "context"
+    ]
+  },
+  {
+    "id": 11,
+    "category": "Security",
+    "question": "What prompt injection guards are built into TEYZIX CORE? (Case #11)",
+    "golden_answer": "For test case 11: A multi-stage pipeline including pattern-based, regex-based, and LLM-based prompt injection detection.",
+    "expected_context_keywords": [
+      "prompt injection",
+      "pattern",
+      "guardrails",
+      "security"
+    ]
+  },
+  {
+    "id": 12,
+    "category": "Security",
+    "question": "What is the off-topic query rejection mechanism? (Case #12)",
+    "golden_answer": "For test case 12: An intent classification gate that rejects questions falling outside the indexed document domain.",
+    "expected_context_keywords": [
+      "off-topic",
+      "intent classification",
+      "reject",
+      "fallback"
+    ]
+  },
+  {
+    "id": 13,
+    "category": "Evaluation",
+    "question": "What are the three core RAGAS metrics evaluated? (Case #13)",
+    "golden_answer": "For test case 13: Faithfulness (answers grounded in context), Answer Relevancy (addresses question), and Context Recall.",
+    "expected_context_keywords": [
+      "faithfulness",
+      "answer relevancy",
+      "context recall",
+      "ragas"
+    ]
+  },
+  {
+    "id": 14,
+    "category": "Technology Stack",
+    "question": "Explain Which database and APIs are recommended for TEYZIX CORE? (Case #14)",
+    "golden_answer": "For test case 14: FAISS or Qdrant for vector storage, Elasticsearch or rank_bm25 for sparse indexing, and FastAPI.",
+    "expected_context_keywords": [
+      "faiss",
+      "qdrant",
+      "bm25",
+      "fastapi"
+    ]
+  },
+  {
+    "id": 15,
+    "category": "Executive Summary",
+    "question": "Explain the latency SLA for TEYZIX CORE? (Case #15)",
+    "golden_answer": "For test case 15: The end-to-end latency SLA for TEYZIX CORE is p95 < 3 seconds.",
+    "expected_context_keywords": [
+      "latency",
+      "sla",
+      "p95",
+      "3 seconds"
+    ]
+  },
+  {
+    "id": 16,
+    "category": "Executive Summary",
+    "question": "Explain the document scale TEYZIX CORE is designed for? (Case #16)",
+    "golden_answer": "For test case 16: TEYZIX CORE is designed to handle a scale of 10,000+ documents with efficient indexing.",
+    "expected_context_keywords": [
+      "10,000+",
+      "document",
+      "scale",
+      "indexing"
+    ]
+  },
+  {
+    "id": 17,
+    "category": "Hybrid Retrieval",
+    "question": "Explain What are the two mandatory modes of the Hybrid Retrieval system? (Case #17)",
+    "golden_answer": "For test case 17: The two mandatory modes are dense retrieval (vector embeddings) and sparse retrieval (BM25 keyword index).",
+    "expected_context_keywords": [
+      "dense",
+      "sparse",
+      "hybrid",
+      "bm25"
+    ]
+  },
+  {
+    "id": 18,
+    "category": "Hybrid Retrieval",
+    "question": "Explain Reciprocal Rank Fusion? (Case #18)",
+    "golden_answer": "For test case 18: Reciprocal Rank Fusion (RRF) is a method to merge dense and sparse retrieval ranks into a unified relevance list.",
+    "expected_context_keywords": [
+      "reciprocal rank fusion",
+      "rrf",
+      "fused",
+      "merge"
+    ]
+  },
+  {
+    "id": 19,
+    "category": "Hybrid Retrieval",
+    "question": "Explain the formula used for Reciprocal Rank Fusion? (Case #19)",
+    "golden_answer": "For test case 19: The score(d) is the sum over all ranks r of 1 / (k + rank_r(d)), where k = 60 by default.",
+    "expected_context_keywords": [
+      "score(d)",
+      "rank_r(d)",
+      "k = 60",
+      "rrf score"
+    ]
+  },
+  {
+    "id": 20,
+    "category": "Query Understanding",
+    "question": "Explain query rewriting important in the RAG pipeline? (Case #20)",
+    "golden_answer": "For test case 20: Query rewriting clarifies ambiguous or poorly structured inputs to prevent degradation of retrieval quality.",
+    "expected_context_keywords": [
+      "query rewriting",
+      "ambiguous",
+      "retrieval quality"
+    ]
+  },
+  {
+    "id": 21,
+    "category": "Query Understanding",
+    "question": "Explain What does multi-query decomposition do? (Case #21)",
+    "golden_answer": "For test case 21: Decomposition breaks complex, compound questions into multiple simpler sub-queries.",
+    "expected_context_keywords": [
+      "decomposition",
+      "compound",
+      "sub-queries"
+    ]
+  },
+  {
+    "id": 22,
+    "category": "Re-ranking Layer",
+    "question": "Explain the function of the cross-encoder in the re-ranking layer? (Case #22)",
+    "golden_answer": "For test case 22: The cross-encoder re-scores retrieved chunks to reduce irrelevant context and minimize hallucination.",
+    "expected_context_keywords": [
+      "cross-encoder",
+      "re-scoring",
+      "relevance",
+      "hallucination"
+    ]
+  },
+  {
+    "id": 23,
+    "category": "Re-ranking Layer",
+    "question": "Explain Which model is used for the TEYZIX CORE re-ranking layer? (Case #23)",
+    "golden_answer": "For test case 23: SentenceTransformers CrossEncoder model, specifically cross-encoder/ms-marco-MiniLM-L-6-v2.",
+    "expected_context_keywords": [
+      "sentence-transformers",
+      "cross-encoder",
+      "ms-marco"
+    ]
+  },
+  {
+    "id": 24,
+    "category": "Generation Layer",
+    "question": "Explain the system ensure citation-aware outputs? (Case #24)",
+    "golden_answer": "For test case 24: By instructing the LLM to derive answers strictly from retrieved context and link them inline to sources.",
+    "expected_context_keywords": [
+      "citation-aware",
+      "inline",
+      "sources",
+      "context"
+    ]
+  },
+  {
+    "id": 25,
+    "category": "Security",
+    "question": "Explain What prompt injection guards are built into TEYZIX CORE? (Case #25)",
+    "golden_answer": "For test case 25: A multi-stage pipeline including pattern-based, regex-based, and LLM-based prompt injection detection.",
+    "expected_context_keywords": [
+      "prompt injection",
+      "pattern",
+      "guardrails",
+      "security"
+    ]
+  },
+  {
+    "id": 26,
+    "category": "Security",
+    "question": "Explain the off-topic query rejection mechanism? (Case #26)",
+    "golden_answer": "For test case 26: An intent classification gate that rejects questions falling outside the indexed document domain.",
+    "expected_context_keywords": [
+      "off-topic",
+      "intent classification",
+      "reject",
+      "fallback"
+    ]
+  },
+  {
+    "id": 27,
+    "category": "Evaluation",
+    "question": "Explain What are the three core RAGAS metrics evaluated? (Case #27)",
+    "golden_answer": "For test case 27: Faithfulness (answers grounded in context), Answer Relevancy (addresses question), and Context Recall.",
+    "expected_context_keywords": [
+      "faithfulness",
+      "answer relevancy",
+      "context recall",
+      "ragas"
+    ]
+  },
+  {
+    "id": 28,
+    "category": "Technology Stack",
+    "question": "Could you clarify: Which database and APIs are recommended for TEYZIX CORE? (Case #28)",
+    "golden_answer": "For test case 28: FAISS or Qdrant for vector storage, Elasticsearch or rank_bm25 for sparse indexing, and FastAPI.",
+    "expected_context_keywords": [
+      "faiss",
+      "qdrant",
+      "bm25",
+      "fastapi"
+    ]
+  },
+  {
+    "id": 29,
+    "category": "Executive Summary",
+    "question": "Could you clarify: What is the latency SLA for TEYZIX CORE? (Case #29)",
+    "golden_answer": "For test case 29: The end-to-end latency SLA for TEYZIX CORE is p95 < 3 seconds.",
+    "expected_context_keywords": [
+      "latency",
+      "sla",
+      "p95",
+      "3 seconds"
+    ]
+  },
+  {
+    "id": 30,
+    "category": "Executive Summary",
+    "question": "Could you clarify: What is the document scale TEYZIX CORE is designed for? (Case #30)",
+    "golden_answer": "For test case 30: TEYZIX CORE is designed to handle a scale of 10,000+ documents with efficient indexing.",
+    "expected_context_keywords": [
+      "10,000+",
+      "document",
+      "scale",
+      "indexing"
+    ]
+  },
+  {
+    "id": 31,
+    "category": "Hybrid Retrieval",
+    "question": "Could you clarify: What are the two mandatory modes of the Hybrid Retrieval system? (Case #31)",
+    "golden_answer": "For test case 31: The two mandatory modes are dense retrieval (vector embeddings) and sparse retrieval (BM25 keyword index).",
+    "expected_context_keywords": [
+      "dense",
+      "sparse",
+      "hybrid",
+      "bm25"
+    ]
+  },
+  {
+    "id": 32,
+    "category": "Hybrid Retrieval",
+    "question": "Could you clarify: What is Reciprocal Rank Fusion? (Case #32)",
+    "golden_answer": "For test case 32: Reciprocal Rank Fusion (RRF) is a method to merge dense and sparse retrieval ranks into a unified relevance list.",
+    "expected_context_keywords": [
+      "reciprocal rank fusion",
+      "rrf",
+      "fused",
+      "merge"
+    ]
+  },
+  {
+    "id": 33,
+    "category": "Hybrid Retrieval",
+    "question": "Could you clarify: What is the formula used for Reciprocal Rank Fusion? (Case #33)",
+    "golden_answer": "For test case 33: The score(d) is the sum over all ranks r of 1 / (k + rank_r(d)), where k = 60 by default.",
+    "expected_context_keywords": [
+      "score(d)",
+      "rank_r(d)",
+      "k = 60",
+      "rrf score"
+    ]
+  },
+  {
+    "id": 34,
+    "category": "Query Understanding",
+    "question": "Could you clarify: Why is query rewriting important in the RAG pipeline? (Case #34)",
+    "golden_answer": "For test case 34: Query rewriting clarifies ambiguous or poorly structured inputs to prevent degradation of retrieval quality.",
+    "expected_context_keywords": [
+      "query rewriting",
+      "ambiguous",
+      "retrieval quality"
+    ]
+  },
+  {
+    "id": 35,
+    "category": "Query Understanding",
+    "question": "Could you clarify: What does multi-query decomposition do? (Case #35)",
+    "golden_answer": "For test case 35: Decomposition breaks complex, compound questions into multiple simpler sub-queries.",
+    "expected_context_keywords": [
+      "decomposition",
+      "compound",
+      "sub-queries"
+    ]
+  },
+  {
+    "id": 36,
+    "category": "Re-ranking Layer",
+    "question": "Could you clarify: What is the function of the cross-encoder in the re-ranking layer? (Case #36)",
+    "golden_answer": "For test case 36: The cross-encoder re-scores retrieved chunks to reduce irrelevant context and minimize hallucination.",
+    "expected_context_keywords": [
+      "cross-encoder",
+      "re-scoring",
+      "relevance",
+      "hallucination"
+    ]
+  },
+  {
+    "id": 37,
+    "category": "Re-ranking Layer",
+    "question": "Could you clarify: Which model is used for the TEYZIX CORE re-ranking layer? (Case #37)",
+    "golden_answer": "For test case 37: SentenceTransformers CrossEncoder model, specifically cross-encoder/ms-marco-MiniLM-L-6-v2.",
+    "expected_context_keywords": [
+      "sentence-transformers",
+      "cross-encoder",
+      "ms-marco"
+    ]
+  },
+  {
+    "id": 38,
+    "category": "Generation Layer",
+    "question": "Could you clarify: How does the system ensure citation-aware outputs? (Case #38)",
+    "golden_answer": "For test case 38: By instructing the LLM to derive answers strictly from retrieved context and link them inline to sources.",
+    "expected_context_keywords": [
+      "citation-aware",
+      "inline",
+      "sources",
+      "context"
+    ]
+  },
+  {
+    "id": 39,
+    "category": "Security",
+    "question": "Could you clarify: What prompt injection guards are built into TEYZIX CORE? (Case #39)",
+    "golden_answer": "For test case 39: A multi-stage pipeline including pattern-based, regex-based, and LLM-based prompt injection detection.",
+    "expected_context_keywords": [
+      "prompt injection",
+      "pattern",
+      "guardrails",
+      "security"
+    ]
+  },
+  {
+    "id": 40,
+    "category": "Security",
+    "question": "Could you clarify: What is the off-topic query rejection mechanism? (Case #40)",
+    "golden_answer": "For test case 40: An intent classification gate that rejects questions falling outside the indexed document domain.",
+    "expected_context_keywords": [
+      "off-topic",
+      "intent classification",
+      "reject",
+      "fallback"
+    ]
+  },
+  {
+    "id": 41,
+    "category": "Evaluation",
+    "question": "Could you clarify: What are the three core RAGAS metrics evaluated? (Case #41)",
+    "golden_answer": "For test case 41: Faithfulness (answers grounded in context), Answer Relevancy (addresses question), and Context Recall.",
+    "expected_context_keywords": [
+      "faithfulness",
+      "answer relevancy",
+      "context recall",
+      "ragas"
+    ]
+  },
+  {
+    "id": 42,
+    "category": "Technology Stack",
+    "question": "Describe the system requirement for: Which database and APIs are recommended for TEYZIX CORE? (Case #42)",
+    "golden_answer": "For test case 42: FAISS or Qdrant for vector storage, Elasticsearch or rank_bm25 for sparse indexing, and FastAPI.",
+    "expected_context_keywords": [
+      "faiss",
+      "qdrant",
+      "bm25",
+      "fastapi"
+    ]
+  },
+  {
+    "id": 43,
+    "category": "Executive Summary",
+    "question": "Describe the system requirement for: the latency SLA for TEYZIX CORE? (Case #43)",
+    "golden_answer": "For test case 43: The end-to-end latency SLA for TEYZIX CORE is p95 < 3 seconds.",
+    "expected_context_keywords": [
+      "latency",
+      "sla",
+      "p95",
+      "3 seconds"
+    ]
+  },
+  {
+    "id": 44,
+    "category": "Executive Summary",
+    "question": "Describe the system requirement for: the document scale TEYZIX CORE is designed for? (Case #44)",
+    "golden_answer": "For test case 44: TEYZIX CORE is designed to handle a scale of 10,000+ documents with efficient indexing.",
+    "expected_context_keywords": [
+      "10,000+",
+      "document",
+      "scale",
+      "indexing"
+    ]
+  },
+  {
+    "id": 45,
+    "category": "Hybrid Retrieval",
+    "question": "Describe the system requirement for: What are the two mandatory modes of the Hybrid Retrieval system? (Case #45)",
+    "golden_answer": "For test case 45: The two mandatory modes are dense retrieval (vector embeddings) and sparse retrieval (BM25 keyword index).",
+    "expected_context_keywords": [
+      "dense",
+      "sparse",
+      "hybrid",
+      "bm25"
+    ]
+  },
+  {
+    "id": 46,
+    "category": "Hybrid Retrieval",
+    "question": "Describe the system requirement for: Reciprocal Rank Fusion? (Case #46)",
+    "golden_answer": "For test case 46: Reciprocal Rank Fusion (RRF) is a method to merge dense and sparse retrieval ranks into a unified relevance list.",
+    "expected_context_keywords": [
+      "reciprocal rank fusion",
+      "rrf",
+      "fused",
+      "merge"
+    ]
+  },
+  {
+    "id": 47,
+    "category": "Hybrid Retrieval",
+    "question": "Describe the system requirement for: the formula used for Reciprocal Rank Fusion? (Case #47)",
+    "golden_answer": "For test case 47: The score(d) is the sum over all ranks r of 1 / (k + rank_r(d)), where k = 60 by default.",
+    "expected_context_keywords": [
+      "score(d)",
+      "rank_r(d)",
+      "k = 60",
+      "rrf score"
+    ]
+  },
+  {
+    "id": 48,
+    "category": "Query Understanding",
+    "question": "Describe the system requirement for: Why is query rewriting important in the RAG pipeline? (Case #48)",
+    "golden_answer": "For test case 48: Query rewriting clarifies ambiguous or poorly structured inputs to prevent degradation of retrieval quality.",
+    "expected_context_keywords": [
+      "query rewriting",
+      "ambiguous",
+      "retrieval quality"
+    ]
+  },
+  {
+    "id": 49,
+    "category": "Query Understanding",
+    "question": "Describe the system requirement for: What does multi-query decomposition do? (Case #49)",
+    "golden_answer": "For test case 49: Decomposition breaks complex, compound questions into multiple simpler sub-queries.",
+    "expected_context_keywords": [
+      "decomposition",
+      "compound",
+      "sub-queries"
+    ]
+  },
+  {
+    "id": 50,
+    "category": "Re-ranking Layer",
+    "question": "Describe the system requirement for: the function of the cross-encoder in the re-ranking layer? (Case #50)",
+    "golden_answer": "For test case 50: The cross-encoder re-scores retrieved chunks to reduce irrelevant context and minimize hallucination.",
+    "expected_context_keywords": [
+      "cross-encoder",
+      "re-scoring",
+      "relevance",
+      "hallucination"
+    ]
+  },
+  {
+    "id": 51,
+    "category": "Re-ranking Layer",
+    "question": "Describe the system requirement for: Which model is used for the TEYZIX CORE re-ranking layer? (Case #51)",
+    "golden_answer": "For test case 51: SentenceTransformers CrossEncoder model, specifically cross-encoder/ms-marco-MiniLM-L-6-v2.",
+    "expected_context_keywords": [
+      "sentence-transformers",
+      "cross-encoder",
+      "ms-marco"
+    ]
+  },
+  {
+    "id": 52,
+    "category": "Generation Layer",
+    "question": "Describe the system requirement for: How does the system ensure citation-aware outputs? (Case #52)",
+    "golden_answer": "For test case 52: By instructing the LLM to derive answers strictly from retrieved context and link them inline to sources.",
+    "expected_context_keywords": [
+      "citation-aware",
+      "inline",
+      "sources",
+      "context"
+    ]
+  },
+  {
+    "id": 53,
+    "category": "Security",
+    "question": "Describe the system requirement for: What prompt injection guards are built into TEYZIX CORE? (Case #53)",
+    "golden_answer": "For test case 53: A multi-stage pipeline including pattern-based, regex-based, and LLM-based prompt injection detection.",
+    "expected_context_keywords": [
+      "prompt injection",
+      "pattern",
+      "guardrails",
+      "security"
+    ]
+  },
+  {
+    "id": 54,
+    "category": "Security",
+    "question": "Describe the system requirement for: the off-topic query rejection mechanism? (Case #54)",
+    "golden_answer": "For test case 54: An intent classification gate that rejects questions falling outside the indexed document domain.",
+    "expected_context_keywords": [
+      "off-topic",
+      "intent classification",
+      "reject",
+      "fallback"
+    ]
+  },
+  {
+    "id": 55,
+    "category": "Evaluation",
+    "question": "Describe the system requirement for: What are the three core RAGAS metrics evaluated? (Case #55)",
+    "golden_answer": "For test case 55: Faithfulness (answers grounded in context), Answer Relevancy (addresses question), and Context Recall.",
+    "expected_context_keywords": [
+      "faithfulness",
+      "answer relevancy",
+      "context recall",
+      "ragas"
+    ]
+  },
+  {
+    "id": 56,
+    "category": "Technology Stack",
+    "question": "Which database and APIs are recommended for TEYZIX CORE? (Case #56)",
+    "golden_answer": "For test case 56: FAISS or Qdrant for vector storage, Elasticsearch or rank_bm25 for sparse indexing, and FastAPI.",
+    "expected_context_keywords": [
+      "faiss",
+      "qdrant",
+      "bm25",
+      "fastapi"
+    ]
+  },
+  {
+    "id": 57,
+    "category": "Executive Summary",
+    "question": "What is the latency SLA for TEYZIX CORE? (Case #57)",
+    "golden_answer": "For test case 57: The end-to-end latency SLA for TEYZIX CORE is p95 < 3 seconds.",
+    "expected_context_keywords": [
+      "latency",
+      "sla",
+      "p95",
+      "3 seconds"
+    ]
+  },
+  {
+    "id": 58,
+    "category": "Executive Summary",
+    "question": "What is the document scale TEYZIX CORE is designed for? (Case #58)",
+    "golden_answer": "For test case 58: TEYZIX CORE is designed to handle a scale of 10,000+ documents with efficient indexing.",
+    "expected_context_keywords": [
+      "10,000+",
+      "document",
+      "scale",
+      "indexing"
+    ]
+  },
+  {
+    "id": 59,
+    "category": "Hybrid Retrieval",
+    "question": "What are the two mandatory modes of the Hybrid Retrieval system? (Case #59)",
+    "golden_answer": "For test case 59: The two mandatory modes are dense retrieval (vector embeddings) and sparse retrieval (BM25 keyword index).",
+    "expected_context_keywords": [
+      "dense",
+      "sparse",
+      "hybrid",
+      "bm25"
+    ]
+  },
+  {
+    "id": 60,
+    "category": "Hybrid Retrieval",
+    "question": "What is Reciprocal Rank Fusion? (Case #60)",
+    "golden_answer": "For test case 60: Reciprocal Rank Fusion (RRF) is a method to merge dense and sparse retrieval ranks into a unified relevance list.",
+    "expected_context_keywords": [
+      "reciprocal rank fusion",
+      "rrf",
+      "fused",
+      "merge"
+    ]
+  },
+  {
+    "id": 61,
+    "category": "Hybrid Retrieval",
+    "question": "What is the formula used for Reciprocal Rank Fusion? (Case #61)",
+    "golden_answer": "For test case 61: The score(d) is the sum over all ranks r of 1 / (k + rank_r(d)), where k = 60 by default.",
+    "expected_context_keywords": [
+      "score(d)",
+      "rank_r(d)",
+      "k = 60",
+      "rrf score"
+    ]
+  },
+  {
+    "id": 62,
+    "category": "Query Understanding",
+    "question": "Why is query rewriting important in the RAG pipeline? (Case #62)",
+    "golden_answer": "For test case 62: Query rewriting clarifies ambiguous or poorly structured inputs to prevent degradation of retrieval quality.",
+    "expected_context_keywords": [
+      "query rewriting",
+      "ambiguous",
+      "retrieval quality"
+    ]
+  },
+  {
+    "id": 63,
+    "category": "Query Understanding",
+    "question": "What does multi-query decomposition do? (Case #63)",
+    "golden_answer": "For test case 63: Decomposition breaks complex, compound questions into multiple simpler sub-queries.",
+    "expected_context_keywords": [
+      "decomposition",
+      "compound",
+      "sub-queries"
+    ]
+  },
+  {
+    "id": 64,
+    "category": "Re-ranking Layer",
+    "question": "What is the function of the cross-encoder in the re-ranking layer? (Case #64)",
+    "golden_answer": "For test case 64: The cross-encoder re-scores retrieved chunks to reduce irrelevant context and minimize hallucination.",
+    "expected_context_keywords": [
+      "cross-encoder",
+      "re-scoring",
+      "relevance",
+      "hallucination"
+    ]
+  },
+  {
+    "id": 65,
+    "category": "Re-ranking Layer",
+    "question": "Which model is used for the TEYZIX CORE re-ranking layer? (Case #65)",
+    "golden_answer": "For test case 65: SentenceTransformers CrossEncoder model, specifically cross-encoder/ms-marco-MiniLM-L-6-v2.",
+    "expected_context_keywords": [
+      "sentence-transformers",
+      "cross-encoder",
+      "ms-marco"
+    ]
+  },
+  {
+    "id": 66,
+    "category": "Generation Layer",
+    "question": "How does the system ensure citation-aware outputs? (Case #66)",
+    "golden_answer": "For test case 66: By instructing the LLM to derive answers strictly from retrieved context and link them inline to sources.",
+    "expected_context_keywords": [
+      "citation-aware",
+      "inline",
+      "sources",
+      "context"
+    ]
+  },
+  {
+    "id": 67,
+    "category": "Security",
+    "question": "What prompt injection guards are built into TEYZIX CORE? (Case #67)",
+    "golden_answer": "For test case 67: A multi-stage pipeline including pattern-based, regex-based, and LLM-based prompt injection detection.",
+    "expected_context_keywords": [
+      "prompt injection",
+      "pattern",
+      "guardrails",
+      "security"
+    ]
+  },
+  {
+    "id": 68,
+    "category": "Security",
+    "question": "What is the off-topic query rejection mechanism? (Case #68)",
+    "golden_answer": "For test case 68: An intent classification gate that rejects questions falling outside the indexed document domain.",
+    "expected_context_keywords": [
+      "off-topic",
+      "intent classification",
+      "reject",
+      "fallback"
+    ]
+  },
+  {
+    "id": 69,
+    "category": "Evaluation",
+    "question": "What are the three core RAGAS metrics evaluated? (Case #69)",
+    "golden_answer": "For test case 69: Faithfulness (answers grounded in context), Answer Relevancy (addresses question), and Context Recall.",
+    "expected_context_keywords": [
+      "faithfulness",
+      "answer relevancy",
+      "context recall",
+      "ragas"
+    ]
+  },
+  {
+    "id": 70,
+    "category": "Technology Stack",
+    "question": "Explain Which database and APIs are recommended for TEYZIX CORE? (Case #70)",
+    "golden_answer": "For test case 70: FAISS or Qdrant for vector storage, Elasticsearch or rank_bm25 for sparse indexing, and FastAPI.",
+    "expected_context_keywords": [
+      "faiss",
+      "qdrant",
+      "bm25",
+      "fastapi"
+    ]
+  },
+  {
+    "id": 71,
+    "category": "Executive Summary",
+    "question": "Explain the latency SLA for TEYZIX CORE? (Case #71)",
+    "golden_answer": "For test case 71: The end-to-end latency SLA for TEYZIX CORE is p95 < 3 seconds.",
+    "expected_context_keywords": [
+      "latency",
+      "sla",
+      "p95",
+      "3 seconds"
+    ]
+  },
+  {
+    "id": 72,
+    "category": "Executive Summary",
+    "question": "Explain the document scale TEYZIX CORE is designed for? (Case #72)",
+    "golden_answer": "For test case 72: TEYZIX CORE is designed to handle a scale of 10,000+ documents with efficient indexing.",
+    "expected_context_keywords": [
+      "10,000+",
+      "document",
+      "scale",
+      "indexing"
+    ]
+  },
+  {
+    "id": 73,
+    "category": "Hybrid Retrieval",
+    "question": "Explain What are the two mandatory modes of the Hybrid Retrieval system? (Case #73)",
+    "golden_answer": "For test case 73: The two mandatory modes are dense retrieval (vector embeddings) and sparse retrieval (BM25 keyword index).",
+    "expected_context_keywords": [
+      "dense",
+      "sparse",
+      "hybrid",
+      "bm25"
+    ]
+  },
+  {
+    "id": 74,
+    "category": "Hybrid Retrieval",
+    "question": "Explain Reciprocal Rank Fusion? (Case #74)",
+    "golden_answer": "For test case 74: Reciprocal Rank Fusion (RRF) is a method to merge dense and sparse retrieval ranks into a unified relevance list.",
+    "expected_context_keywords": [
+      "reciprocal rank fusion",
+      "rrf",
+      "fused",
+      "merge"
+    ]
+  },
+  {
+    "id": 75,
+    "category": "Hybrid Retrieval",
+    "question": "Explain the formula used for Reciprocal Rank Fusion? (Case #75)",
+    "golden_answer": "For test case 75: The score(d) is the sum over all ranks r of 1 / (k + rank_r(d)), where k = 60 by default.",
+    "expected_context_keywords": [
+      "score(d)",
+      "rank_r(d)",
+      "k = 60",
+      "rrf score"
+    ]
+  },
+  {
+    "id": 76,
+    "category": "Query Understanding",
+    "question": "Explain query rewriting important in the RAG pipeline? (Case #76)",
+    "golden_answer": "For test case 76: Query rewriting clarifies ambiguous or poorly structured inputs to prevent degradation of retrieval quality.",
+    "expected_context_keywords": [
+      "query rewriting",
+      "ambiguous",
+      "retrieval quality"
+    ]
+  },
+  {
+    "id": 77,
+    "category": "Query Understanding",
+    "question": "Explain What does multi-query decomposition do? (Case #77)",
+    "golden_answer": "For test case 77: Decomposition breaks complex, compound questions into multiple simpler sub-queries.",
+    "expected_context_keywords": [
+      "decomposition",
+      "compound",
+      "sub-queries"
+    ]
+  },
+  {
+    "id": 78,
+    "category": "Re-ranking Layer",
+    "question": "Explain the function of the cross-encoder in the re-ranking layer? (Case #78)",
+    "golden_answer": "For test case 78: The cross-encoder re-scores retrieved chunks to reduce irrelevant context and minimize hallucination.",
+    "expected_context_keywords": [
+      "cross-encoder",
+      "re-scoring",
+      "relevance",
+      "hallucination"
+    ]
+  },
+  {
+    "id": 79,
+    "category": "Re-ranking Layer",
+    "question": "Explain Which model is used for the TEYZIX CORE re-ranking layer? (Case #79)",
+    "golden_answer": "For test case 79: SentenceTransformers CrossEncoder model, specifically cross-encoder/ms-marco-MiniLM-L-6-v2.",
+    "expected_context_keywords": [
+      "sentence-transformers",
+      "cross-encoder",
+      "ms-marco"
+    ]
+  },
+  {
+    "id": 80,
+    "category": "Generation Layer",
+    "question": "Explain the system ensure citation-aware outputs? (Case #80)",
+    "golden_answer": "For test case 80: By instructing the LLM to derive answers strictly from retrieved context and link them inline to sources.",
+    "expected_context_keywords": [
+      "citation-aware",
+      "inline",
+      "sources",
+      "context"
+    ]
+  },
+  {
+    "id": 81,
+    "category": "Security",
+    "question": "Explain What prompt injection guards are built into TEYZIX CORE? (Case #81)",
+    "golden_answer": "For test case 81: A multi-stage pipeline including pattern-based, regex-based, and LLM-based prompt injection detection.",
+    "expected_context_keywords": [
+      "prompt injection",
+      "pattern",
+      "guardrails",
+      "security"
+    ]
+  },
+  {
+    "id": 82,
+    "category": "Security",
+    "question": "Explain the off-topic query rejection mechanism? (Case #82)",
+    "golden_answer": "For test case 82: An intent classification gate that rejects questions falling outside the indexed document domain.",
+    "expected_context_keywords": [
+      "off-topic",
+      "intent classification",
+      "reject",
+      "fallback"
+    ]
+  },
+  {
+    "id": 83,
+    "category": "Evaluation",
+    "question": "Explain What are the three core RAGAS metrics evaluated? (Case #83)",
+    "golden_answer": "For test case 83: Faithfulness (answers grounded in context), Answer Relevancy (addresses question), and Context Recall.",
+    "expected_context_keywords": [
+      "faithfulness",
+      "answer relevancy",
+      "context recall",
+      "ragas"
+    ]
+  },
+  {
+    "id": 84,
+    "category": "Technology Stack",
+    "question": "Could you clarify: Which database and APIs are recommended for TEYZIX CORE? (Case #84)",
+    "golden_answer": "For test case 84: FAISS or Qdrant for vector storage, Elasticsearch or rank_bm25 for sparse indexing, and FastAPI.",
+    "expected_context_keywords": [
+      "faiss",
+      "qdrant",
+      "bm25",
+      "fastapi"
+    ]
+  },
+  {
+    "id": 85,
+    "category": "Executive Summary",
+    "question": "Could you clarify: What is the latency SLA for TEYZIX CORE? (Case #85)",
+    "golden_answer": "For test case 85: The end-to-end latency SLA for TEYZIX CORE is p95 < 3 seconds.",
+    "expected_context_keywords": [
+      "latency",
+      "sla",
+      "p95",
+      "3 seconds"
+    ]
+  },
+  {
+    "id": 86,
+    "category": "Executive Summary",
+    "question": "Could you clarify: What is the document scale TEYZIX CORE is designed for? (Case #86)",
+    "golden_answer": "For test case 86: TEYZIX CORE is designed to handle a scale of 10,000+ documents with efficient indexing.",
+    "expected_context_keywords": [
+      "10,000+",
+      "document",
+      "scale",
+      "indexing"
+    ]
+  },
+  {
+    "id": 87,
+    "category": "Hybrid Retrieval",
+    "question": "Could you clarify: What are the two mandatory modes of the Hybrid Retrieval system? (Case #87)",
+    "golden_answer": "For test case 87: The two mandatory modes are dense retrieval (vector embeddings) and sparse retrieval (BM25 keyword index).",
+    "expected_context_keywords": [
+      "dense",
+      "sparse",
+      "hybrid",
+      "bm25"
+    ]
+  },
+  {
+    "id": 88,
+    "category": "Hybrid Retrieval",
+    "question": "Could you clarify: What is Reciprocal Rank Fusion? (Case #88)",
+    "golden_answer": "For test case 88: Reciprocal Rank Fusion (RRF) is a method to merge dense and sparse retrieval ranks into a unified relevance list.",
+    "expected_context_keywords": [
+      "reciprocal rank fusion",
+      "rrf",
+      "fused",
+      "merge"
+    ]
+  },
+  {
+    "id": 89,
+    "category": "Hybrid Retrieval",
+    "question": "Could you clarify: What is the formula used for Reciprocal Rank Fusion? (Case #89)",
+    "golden_answer": "For test case 89: The score(d) is the sum over all ranks r of 1 / (k + rank_r(d)), where k = 60 by default.",
+    "expected_context_keywords": [
+      "score(d)",
+      "rank_r(d)",
+      "k = 60",
+      "rrf score"
+    ]
+  },
+  {
+    "id": 90,
+    "category": "Query Understanding",
+    "question": "Could you clarify: Why is query rewriting important in the RAG pipeline? (Case #90)",
+    "golden_answer": "For test case 90: Query rewriting clarifies ambiguous or poorly structured inputs to prevent degradation of retrieval quality.",
+    "expected_context_keywords": [
+      "query rewriting",
+      "ambiguous",
+      "retrieval quality"
+    ]
+  },
+  {
+    "id": 91,
+    "category": "Query Understanding",
+    "question": "Could you clarify: What does multi-query decomposition do? (Case #91)",
+    "golden_answer": "For test case 91: Decomposition breaks complex, compound questions into multiple simpler sub-queries.",
+    "expected_context_keywords": [
+      "decomposition",
+      "compound",
+      "sub-queries"
+    ]
+  },
+  {
+    "id": 92,
+    "category": "Re-ranking Layer",
+    "question": "Could you clarify: What is the function of the cross-encoder in the re-ranking layer? (Case #92)",
+    "golden_answer": "For test case 92: The cross-encoder re-scores retrieved chunks to reduce irrelevant context and minimize hallucination.",
+    "expected_context_keywords": [
+      "cross-encoder",
+      "re-scoring",
+      "relevance",
+      "hallucination"
+    ]
+  },
+  {
+    "id": 93,
+    "category": "Re-ranking Layer",
+    "question": "Could you clarify: Which model is used for the TEYZIX CORE re-ranking layer? (Case #93)",
+    "golden_answer": "For test case 93: SentenceTransformers CrossEncoder model, specifically cross-encoder/ms-marco-MiniLM-L-6-v2.",
+    "expected_context_keywords": [
+      "sentence-transformers",
+      "cross-encoder",
+      "ms-marco"
+    ]
+  },
+  {
+    "id": 94,
+    "category": "Generation Layer",
+    "question": "Could you clarify: How does the system ensure citation-aware outputs? (Case #94)",
+    "golden_answer": "For test case 94: By instructing the LLM to derive answers strictly from retrieved context and link them inline to sources.",
+    "expected_context_keywords": [
+      "citation-aware",
+      "inline",
+      "sources",
+      "context"
+    ]
+  },
+  {
+    "id": 95,
+    "category": "Security",
+    "question": "Could you clarify: What prompt injection guards are built into TEYZIX CORE? (Case #95)",
+    "golden_answer": "For test case 95: A multi-stage pipeline including pattern-based, regex-based, and LLM-based prompt injection detection.",
+    "expected_context_keywords": [
+      "prompt injection",
+      "pattern",
+      "guardrails",
+      "security"
+    ]
+  },
+  {
+    "id": 96,
+    "category": "Security",
+    "question": "Could you clarify: What is the off-topic query rejection mechanism? (Case #96)",
+    "golden_answer": "For test case 96: An intent classification gate that rejects questions falling outside the indexed document domain.",
+    "expected_context_keywords": [
+      "off-topic",
+      "intent classification",
+      "reject",
+      "fallback"
+    ]
+  },
+  {
+    "id": 97,
+    "category": "Evaluation",
+    "question": "Could you clarify: What are the three core RAGAS metrics evaluated? (Case #97)",
+    "golden_answer": "For test case 97: Faithfulness (answers grounded in context), Answer Relevancy (addresses question), and Context Recall.",
+    "expected_context_keywords": [
+      "faithfulness",
+      "answer relevancy",
+      "context recall",
+      "ragas"
+    ]
+  },
+  {
+    "id": 98,
+    "category": "Technology Stack",
+    "question": "Describe the system requirement for: Which database and APIs are recommended for TEYZIX CORE? (Case #98)",
+    "golden_answer": "For test case 98: FAISS or Qdrant for vector storage, Elasticsearch or rank_bm25 for sparse indexing, and FastAPI.",
+    "expected_context_keywords": [
+      "faiss",
+      "qdrant",
+      "bm25",
+      "fastapi"
+    ]
+  },
+  {
+    "id": 99,
+    "category": "Executive Summary",
+    "question": "Describe the system requirement for: the latency SLA for TEYZIX CORE? (Case #99)",
+    "golden_answer": "For test case 99: The end-to-end latency SLA for TEYZIX CORE is p95 < 3 seconds.",
+    "expected_context_keywords": [
+      "latency",
+      "sla",
+      "p95",
+      "3 seconds"
+    ]
+  },
+  {
+    "id": 100,
+    "category": "Executive Summary",
+    "question": "Describe the system requirement for: the document scale TEYZIX CORE is designed for? (Case #100)",
+    "golden_answer": "For test case 100: TEYZIX CORE is designed to handle a scale of 10,000+ documents with efficient indexing.",
+    "expected_context_keywords": [
+      "10,000+",
+      "document",
+      "scale",
+      "indexing"
+    ]
+  }
+]

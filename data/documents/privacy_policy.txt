@@ -1,0 +1,52 @@
+PRIVACY POLICY AND DATA PROTECTION TERMS
+
+Effective Date: January 1, 2024
+Last Updated: March 15, 2024
+Company: LegalTech Solutions Inc.
+
+SECTION 1: INTRODUCTION
+1.1 LegalTech Solutions Inc. ("we", "our", "Company") is committed to protecting the privacy and security of personal data collected from users and clients.
+1.2 This Privacy Policy describes how we collect, use, store, share, and protect personal information in compliance with applicable data protection laws including GDPR and CCPA.
+1.3 By using our services, you consent to the data practices described in this policy.
+
+SECTION 2: DATA COLLECTION
+2.1 Personal Data Collected: We collect name, email address, phone number, company affiliation, billing information, and usage data.
+2.2 Technical Data: We automatically collect IP addresses, browser type, device information, cookies, and session logs.
+2.3 Document Data: Any documents uploaded to our platform are stored encrypted and used solely to provide requested services.
+2.4 We do not collect sensitive personal data such as biometric information, health records, or financial account numbers without explicit consent.
+
+SECTION 3: DATA USAGE
+3.1 Personal data is used to provide and improve our legal technology services.
+3.2 We use data for billing, customer support, and service communications.
+3.3 Anonymized, aggregated data may be used for research and product development.
+3.4 We do not sell personal data to third parties under any circumstances.
+
+SECTION 4: DATA RETENTION
+4.1 Active account data is retained for the duration of the service relationship.
+4.2 Upon account termination, personal data is deleted within 90 days.
+4.3 Legal and financial records are retained for 7 years as required by law.
+4.4 Backup copies are purged within 180 days of the primary deletion.
+
+SECTION 5: USER RIGHTS
+5.1 Right to Access: Users may request a copy of all personal data we hold.
+5.2 Right to Correction: Users may request correction of inaccurate personal data.
+5.3 Right to Deletion: Users may request deletion of their personal data, subject to legal retention requirements.
+5.4 Right to Portability: Users may request data export in a standard machine-readable format.
+5.5 Right to Object: Users may object to processing of personal data for marketing purposes.
+5.6 To exercise these rights, contact privacy@legaltech.com with subject line "Privacy Rights Request".
+
+SECTION 6: DATA SECURITY
+6.1 All data is encrypted in transit using TLS 1.3 and at rest using AES-256 encryption.
+6.2 Access to personal data is restricted to authorized personnel on a need-to-know basis.
+6.3 We conduct annual third-party security audits and penetration testing.
+6.4 In the event of a data breach, affected users will be notified within 72 hours.
+
+SECTION 7: COOKIES
+7.1 We use essential cookies required for service functionality.
+7.2 Analytics cookies track usage patterns to improve our services; users may opt out via browser settings.
+7.3 We do not use third-party advertising cookies.
+
+SECTION 8: CONTACT
+8.1 Data Protection Officer: dpo@legaltech.com
+8.2 Privacy inquiries: privacy@legaltech.com
+8.3 Mailing address: LegalTech Solutions Inc., 100 Tech Plaza, Suite 500, San Francisco, CA 94102
